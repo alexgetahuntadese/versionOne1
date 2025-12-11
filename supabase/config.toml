@@ -1,0 +1,4 @@
+project_id = "inrscavonzaqqjbvawtd"
+
+[functions.daily-token]
+verify_jwt = false
